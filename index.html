@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Creative Home Page</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            background: linear-gradient(135deg, #141e30, #243b55);
+            color: white;
+            overflow: hidden;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 25px 8%;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: #00f2fe;
+            font-size: 28px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00f2fe;
+        }
+
+        /* Home section */
+        .home {
+            height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .content h1 {
+            font-size: 55px;
+            animation: slide 2s ease;
+        }
+
+        .content h1 span {
+            color: #00f2fe;
+        }
+
+        .content p {
+            font-size: 20px;
+            margin: 20px 0;
+            animation: fade 3s ease;
+        }
+
+        /* Button */
+        .btn {
+            padding: 14px 35px;
+            background: #00f2fe;
+            color: #141e30;
+            border: none;
+            border-radius: 30px;
+            font-size: 17px;
+            cursor: pointer;
+            transition: 0.4s;
+        }
+
+        .btn:hover {
+            background: white;
+            transform: scale(1.1);
+            box-shadow: 0 0 25px #00f2fe;
+        }
+
+        /* Floating circles */
+        .circle {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(0, 242, 254, 0.2);
+            animation: float 6s infinite ease-in-out;
+        }
+
+        .circle.one {
+            width: 120px;
+            height: 120px;
+            top: 20%;
+            left: 10%;
+        }
+
+        .circle.two {
+            width: 80px;
+            height: 80px;
+            bottom: 15%;
+            right: 15%;
+            animation-delay: 2s;
+        }
+
+        .circle.three {
+            width: 50px;
+            height: 50px;
+            top: 60%;
+            left: 20%;
+            animation-delay: 1s;
+        }
+
+        /* Animations */
+        @keyframes slide {
+            from {
+                opacity: 0;
+                transform: translateY(-60px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fade {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-40px);
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>Creative.</h2>
+
+        <div>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <div class="circle one"></div>
+    <div class="circle two"></div>
+    <div class="circle three"></div>
+
+    <section class="home">
+        <div class="content">
+
+            <h1>Welcome to <span>My Website</span></h1>
+
+            <p>
+                Explore Creativity, Innovation and Technology.
+                <br>
+                Let's Make Something Amazing!
+            </p>
+
+            <button class="btn" onclick="showMessage()">
+                Get Started
+            </button>
+
+        </div>
+    </section>
+
+    <script>
+        function showMessage() {
+            alert("Welcome! Thanks for visiting my website.");
+        }
+    </script>
+
+</body>
+</html>
